@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kanban To-Do App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="todo-app">
+      <h2>Kanban To-Do App</h2>
+
+      <!-- Input row -->
+      <div class="row">
+        <input type="text" id="input-box" placeholder="Add your task">
+        <select id="priority">
+          <option value="low">Low</option>
+          <option value="medium">Medium</option>
+          <option value="high">High</option>
+        </select>
+        <button onclick="addTask()">Add</button>
+      </div>
+
+      <!-- Kanban board -->
+      <div class="kanban">
+        <div class="column" data-status="todo">
+          <h3>Todo</h3>
+          <ul id="todo" class="task-list"></ul>
+        </div>
+        <div class="column" data-status="in-progress">
+          <h3>In Progress</h3>
+          <ul id="in-progress" class="task-list"></ul>
+        </div>
+        <div class="column" data-status="done">
+          <h3>Done</h3>
+          <ul id="done" class="task-list"></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

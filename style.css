@@ -1,0 +1,103 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+.container {
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #153677, #4e085f);
+  padding: 20px;
+}
+
+.todo-app {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+}
+
+.todo-app h2 {
+  color: #002765;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.row input, .row select {
+  flex: 1;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.row button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  background: #ff5945;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* Kanban board */
+.kanban {
+  display: flex;
+  gap: 20px;
+}
+
+.column {
+  flex: 1;
+  background: #f0f3fa;
+  border-radius: 10px;
+  padding: 15px;
+  min-height: 400px;
+}
+
+.column h3 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.task-list {
+  min-height: 300px;
+}
+
+.task {
+  list-style: none;
+  background: #fff;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: grab;
+  border-left: 6px solid gray;
+}
+
+.task.low { border-left-color: green; }
+.task.medium { border-left-color: orange; }
+.task.high { border-left-color: red; }
+
+.task span {
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+.task .edit {
+  color: #0066cc;
+}
+
+.task .delete {
+  color: #ff5945;
+}
